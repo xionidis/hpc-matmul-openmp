@@ -1,0 +1,25 @@
+# Build artefacts
+matmul_bench
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dSYM/
+*.out
+
+# Temporary outputs (results.csv and speedup_benchmark.png are meant to be committed)
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
